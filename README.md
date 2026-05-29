@@ -1,28 +1,48 @@
-# Qian Qian Wang Personal Resume Site
+# Qian Qian Wang Career Profile
 
-Static bilingual resume site for `jessiewangqq/jessie-wangqq.github.io`.
+Static bilingual career profile site for `jessiewangqq/career-profile`.
 
 ## Structure
 
-- `index.html` - single-page resume.
+- `index.html` - default career overview page.
 - `styles.css` - responsive visual design.
 - `script.js` - section interaction.
 - `assets/hero-terminal-network.png` - generated hero image for terminal/payment/IoT positioning.
+
+## Version Plan
+
+This repository is named for a broader career profile so it can later host multiple resume variants for different target roles.
+
+Planned paths:
+
+```text
+/
+/client/
+/ai-solutions/
+/medical-rd/
+```
+
+Suggested positioning:
+
+- `/` - overall career profile and public landing page.
+- `/client/` - client, Android, IoT terminal, SDK, NFC, and camera application roles.
+- `/ai-solutions/` - AI technical solution and implementation roles.
+- `/medical-rd/` - medical R&D and healthcare technology roles.
 
 ## GitHub Pages
 
 Current GitHub repository:
 
 ```text
-https://github.com/jessiewangqq/jessie-wangqq.github.io
+https://github.com/jessiewangqq/career-profile
 ```
 
 Push this folder to the repository's `main` branch, then enable GitHub Pages from the repository settings.
 
-Because the account is `jessiewangqq` and the repository is `jessie-wangqq.github.io`, this is not a GitHub Pages user-site repository name match. By default, GitHub Pages will usually serve it as a project site:
+Because this repository is not named `jessiewangqq.github.io`, GitHub Pages serves it as a project site:
 
 ```text
-https://jessiewangqq.github.io/jessie-wangqq.github.io/
+https://jessiewangqq.github.io/career-profile/
 ```
 
 If you want the cleaner user-site URL `https://jessiewangqq.github.io`, rename or create the repository as `jessiewangqq.github.io`.
